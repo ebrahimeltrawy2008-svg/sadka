@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>صدقة جارية عن روح المرحومة هبة عادل بسيوني</title>
-<meta name="description" content="صدقة جارية عن روح المرحومة هبة عادل بسيوني: المصحف الشريف وأذكار اليوم والليلة وأدعية. اللهم اغفر لها وارحمها.">
+<meta name="description" content="صدقة جارية عن روح المرحومة هبة عادل بسيوني: سورة الفاتحة وأدعية. اللهم اغفر لها وارحمها.">
 <meta name="theme-color" content="#0b3b36">
 <meta property="og:title" content="صدقة جارية عن روح المرحومة هبة عادل بسيوني">
-<meta property="og:description" content="المصحف الشريف والأذكار والأدعية. اقرأ وادعُ لها بالرحمة والمغفرة.">
+<meta property="og:description" content="سورة الفاتحة والأدعية. اقرأ وادعُ لها بالرحمة والمغفرة.">
 <meta property="og:locale" content="ar_EG">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
@@ -20,8 +20,7 @@
   </a>
   <nav class="nav" aria-label="التنقل">
     <a href="#tasbih">التسبيح</a>
-    <a href="#quran">المصحف</a>
-    <a href="#adhkar">الأذكار</a>
+    <a href="#quran">الفاتحة</a>
     <a href="#dua">دعاء لها</a>
   </nav>
   <button id="themeBtn" class="icon-btn" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">◐</button>
@@ -44,8 +43,8 @@
     <h1 class="name">هبة عادل بسيوني</h1>
     <p class="dua-line">اللهم اغفر لها وارحمها، وعافها واعفُ عنها، وأكرم نُزُلها، ووسّع مُدخلها، واجعل قبرها روضة من رياض الجنة</p>
     <div class="cta">
-      <a class="btn primary" href="#quran">اقرأ من المصحف</a>
-      <a class="btn" href="#adhkar">الأذكار</a>
+      <a class="btn primary" href="#quran">اقرأ الفاتحة</a>
+      <a class="btn" href="#dua">دعاء لها</a>
     </div>
     <p class="hadith">قال رسول الله ﷺ: «إذا مات الإنسان انقطع عنه عمله إلا من ثلاثة: إلا من صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له» <small>رواه مسلم</small></p>
   </div>
@@ -63,49 +62,26 @@
     </button>
     <div class="ts-meta"><span>إجمالي ما سبّحتَ في هذا الجهاز: <b id="tsTotal">٠</b></span><button class="reset" id="tsReset">إعادة</button></div>
   </div>
-  <div class="feature">
-    <button class="feat" data-s="36"><strong>سورة يس</strong><span>اقرأها وأهدِ ثوابها لها، فيها نور ورحمة بإذن الله.</span></button>
-    <button class="feat" data-s="1"><strong>سورة الفاتحة</strong><span>اقرأها وادعُ لها بالرحمة والمغفرة.</span></button>
-    <button class="feat" data-s="67"><strong>سورة الملك</strong><span>من السور التي جاء في فضلها أنها تشفع لقارئها.</span></button>
-  </div>
 </section>
 
 <section class="sec" id="quran">
   <div class="sec-head">
-    <h2>المصحف الشريف</h2>
-    <p>القرآن الكريم كاملًا بالرسم العثماني. اقرأ، ثم أهدِ ثواب قراءتك بالدعاء لها.</p>
+    <h2>سورة الفاتحة</h2>
+    <p>بالرسم العثماني. اقرأ، ثم أهدِ ثواب قراءتك بالدعاء لها.</p>
   </div>
   <div class="reader-wrap">
-    <aside class="surah-panel" id="surahPanel">
-      <input id="surahSearch" type="search" placeholder="ابحث عن سورة (اسم أو رقم)" aria-label="ابحث عن سورة" autocomplete="off">
-      <ul id="surahList" class="surah-list"></ul>
-    </aside>
     <article class="reader" id="reader" aria-live="polite">
       <div class="reader-bar">
-        <button id="listBtn" class="btn small only-mobile">السور</button>
         <div class="reader-title"><strong id="rTitle">اختر سورة</strong><span id="rMeta"></span></div>
         <div class="fs">
           <button id="fsDown" class="icon-btn" aria-label="تصغير الخط">أ−</button>
           <button id="fsUp" class="icon-btn" aria-label="تكبير الخط">أ+</button>
         </div>
       </div>
-      <div id="rBody" class="rbody"><p class="placeholder">اختر سورة من القائمة، أو <button class="link" id="openFatiha">ابدأ بسورة الفاتحة</button>.</p></div>
-      <div class="reader-nav">
-        <button id="prevS" class="btn small">السورة السابقة</button>
-        <button id="nextS" class="btn small">السورة التالية</button>
-      </div>
+      <div id="rBody" class="rbody"></div>
     </article>
   </div>
   <p id="resume" class="resume" hidden></p>
-</section>
-
-<section class="sec alt" id="adhkar">
-  <div class="sec-head">
-    <h2>الأذكار</h2>
-    <p>اضغط على الذكر لتعدّ التكرار. للتصفير اضغط على «إعادة».</p>
-  </div>
-  <div id="tabs" class="tabs" role="tablist"></div>
-  <div id="adhkarList" class="adhkar-list"></div>
 </section>
 
 <section class="sec" id="dua">
